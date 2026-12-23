@@ -3,16 +3,16 @@ layout: single
 title: "Nose Cone Analysis"
 excerpt: "Simulated drag at Mach 0.7 and the strength of the shock cord pin"
 context: "Project Daedalus, UCSD Rocket Propulsion Laboratory"
-permalink: /portfolio/1-project-daedalus/nose-cone-analysis/
-parent_url: /portfolio/1-project-daedalus/
-parent_title: "Project Daedalus"
-order: 3
+permalink: /portfolio/1-project-daedalus/nose-cone/analysis/
+parent_url: /portfolio/1-project-daedalus/nose-cone/
+parent_title: "Nose Cone"
+order: 2
 author_profile: true
 share: false
 comments: false
 ---
 
-Two checks on the 76 mm Von Kármán nose cone made with the [nose cone generator](/portfolio/1-project-daedalus/nose-cone/): how much drag it adds, and how hard the shock cord can pull on it.
+Two checks on the 76 mm Von Kármán nose cone made with the [nose cone generator](/portfolio/1-project-daedalus/nose-cone/generator/): how much drag it adds, and how hard the shock cord can pull on it.
 
 Drag at Mach 0.7
 ======

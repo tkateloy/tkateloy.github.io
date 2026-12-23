@@ -4,7 +4,8 @@ excerpt: "Avionics lead and structures member on Team Centauri, building a G-cla
 context: "UCSD Rocket Propulsion Laboratory, Fall 2026 – Present"
 collection: portfolio
 listing_image: /images/daedalus-rocket.jpg
-listing_image_alt: "CAD render of the rocket's fin can and nose cone, lined up along the rocket's axis"
+listing_video: /images/daedalus-rocket.mp4
+listing_image_alt: "Animation of the rocket's fin can, body tube and nose cone sliding together, then the rocket spinning and flying off to the right"
 share: false
 comments: false
 ---

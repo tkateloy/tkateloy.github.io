@@ -9,7 +9,7 @@ author_profile: true
 
 <ul class="project-list">
 {% for post in site.portfolio %}{% unless post.misc %}
-  {% include project-row.html post=post %}
+  {% include project-row.html post=post show_image=true %}
 {% endunless %}{% endfor %}
 </ul>
 

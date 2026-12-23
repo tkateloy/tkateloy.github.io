@@ -3,6 +3,8 @@ title: "Rocket Propulsion Lab at UCSD - Project Daedalus"
 excerpt: "Avionics lead and structures member on Team Centauri, building a G-class rocket with barometric recovery deployment"
 context: "UCSD Rocket Propulsion Laboratory, Fall 2026 – Present"
 collection: portfolio
+listing_image: /images/daedalus-rocket.jpg
+listing_image_alt: "CAD render of the rocket's fin can and nose cone, lined up along the rocket's axis"
 share: false
 comments: false
 ---

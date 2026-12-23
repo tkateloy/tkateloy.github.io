@@ -3,7 +3,7 @@
   <a class="project__link" href="{{ base_path }}{{ include.post.url }}">
     <h2 class="project__title">{{ include.post.title }}</h2>
     {% if include.post.context %}<p class="project__context">{{ include.post.context }}</p>{% endif %}
-    {% if include.show_image and include.post.listing_image %}<img class="project__image" src="{{ base_path }}{{ include.post.listing_image }}" alt="{{ include.post.listing_image_alt }}" width="1440" height="450">{% endif %}
+    {% if include.show_image and include.post.listing_image %}<img class="project__image" src="{{ base_path }}{{ include.post.listing_image }}" alt="{{ include.post.listing_image_alt }}">{% endif %}
     {% if include.post.excerpt %}<p class="project__summary">{{ include.post.excerpt | strip_html }}</p>{% endif %}
   </a>
 </li>

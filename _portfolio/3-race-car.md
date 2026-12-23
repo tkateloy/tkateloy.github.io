@@ -3,6 +3,8 @@ title: "ESP32 - 1:10 Scale Bluetooth Race Car"
 excerpt: "A 3D-printed 1:10 race car designed from scratch with a custom gearbox, suspension, transmission and steering. Top speed: 42 mph"
 context: "Ventura College, Physics final project, Spring 2026"
 collection: portfolio
+listing_image: /images/rc-car-cad.jpg
+listing_image_alt: "Full race car assembly in SolidWorks"
 share: false
 comments: false
 ---

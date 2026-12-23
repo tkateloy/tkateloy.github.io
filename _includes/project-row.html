@@ -1,9 +1,35 @@
 {% include base_path %}
+{% if include.show_image and include.post.listing_video %}
+<li class="project">
+  <a class="project__link project__link--top" href="{{ base_path }}{{ include.post.url }}">
+    <h2 class="project__title">{{ include.post.title }}</h2>
+    {% if include.post.context %}<p class="project__context">{{ include.post.context }}</p>{% endif %}
+  </a>
+  <div class="project__media">
+    <video class="project__image" autoplay muted loop playsinline preload="auto" width="1440" height="450" poster="{{ base_path }}{{ include.post.listing_image }}" src="{{ base_path }}{{ include.post.listing_video }}" aria-label="{{ include.post.listing_image_alt }}"></video>
+    <button class="project__play" type="button">Play</button>
+  </div>
+  {% if include.post.excerpt %}<p class="project__summary project__summary--after">{{ include.post.excerpt | strip_html }}</p>{% endif %}
+  <script>
+    (function () {
+      var box = document.currentScript.parentNode, v = box.querySelector('video'), b = box.querySelector('button');
+      function label() { b.textContent = v.paused ? 'Play' : 'Pause'; b.classList.toggle('is-paused', v.paused); }
+      function toggle() { if (v.paused) { v.muted = true; v.play(); } else { v.pause(); } }
+      v.muted = true;
+      v.addEventListener('play', label); v.addEventListener('pause', label);
+      v.addEventListener('click', toggle); b.addEventListener('click', toggle);
+      var p = v.play(); if (p && p.catch) { p.catch(label); }
+      label();
+    })();
+  </script>
+</li>
+{% else %}
 <li class="project">
   <a class="project__link" href="{{ base_path }}{{ include.post.url }}">
     <h2 class="project__title">{{ include.post.title }}</h2>
     {% if include.post.context %}<p class="project__context">{{ include.post.context }}</p>{% endif %}
-    {% if include.show_image and include.post.listing_video %}<video class="project__image" autoplay muted loop playsinline preload="metadata" width="1440" height="450" poster="{{ base_path }}{{ include.post.listing_image }}" aria-label="{{ include.post.listing_image_alt }}"><source src="{{ base_path }}{{ include.post.listing_video }}" type="video/mp4" media="(prefers-reduced-motion: no-preference)"></video>{% elsif include.show_image and include.post.listing_image %}<img class="project__image" src="{{ base_path }}{{ include.post.listing_image }}" alt="{{ include.post.listing_image_alt }}">{% endif %}
+    {% if include.show_image and include.post.listing_image %}<img class="project__image" src="{{ base_path }}{{ include.post.listing_image }}" alt="{{ include.post.listing_image_alt }}">{% endif %}
     {% if include.post.excerpt %}<p class="project__summary">{{ include.post.excerpt | strip_html }}</p>{% endif %}
   </a>
 </li>
+{% endif %}

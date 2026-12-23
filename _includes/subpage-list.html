@@ -1,0 +1,4 @@
+{% assign subpages = site.pages | where: "parent_url", page.url | sort: "order" %}
+<ul class="subpages">
+{% for sub in subpages %}<li><a href="{{ sub.url }}">{{ sub.title }}</a><span>{{ sub.excerpt | strip_html }}</span></li>
+{% endfor %}</ul>

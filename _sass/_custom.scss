@@ -226,6 +226,47 @@ a:focus-visible, button:focus-visible, .btn:focus-visible {
   border: 1px solid var(--line);
 }
 
+.project__link--top { padding-bottom: 0; }
+.project__summary--after { padding-bottom: 1.3em; }
+.project__media { position: relative; video { cursor: pointer; } }
+
+.project__play {
+  position: absolute;
+  right: 0.6em;
+  bottom: 0.6em;
+  padding: 0.25em 0.8em;
+  font: inherit;
+  font-size: 0.85em;
+  color: #1f4fbf;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #c9d3e3;
+  cursor: pointer;
+  &:hover, &.is-paused { background: #1f4fbf; border-color: #1f4fbf; color: #fff; }
+}
+
+/* ---------- Big topics and their subpages ---------- */
+
+.page__content .topic {
+  font-size: 2.1em;
+  line-height: 1.1;
+  margin: 1.3em 0 0.5em;
+  padding-top: 0.55em;
+  border-top: 2px solid var(--ink);
+}
+
+.page__content ul.subpages {
+  list-style: none;
+  margin: 1em 0 2em;
+  padding: 0 0 0 1.1em;
+  border-left: 2px solid var(--line);
+
+  li { margin: 0 0 1.1em; }
+  li:last-child { margin-bottom: 0; }
+  a { display: block; width: fit-content; font-size: 1.12em; font-weight: 600; color: var(--accent); text-decoration: underline; }
+  a:hover { color: var(--accent-ink); }
+  span { display: block; color: var(--ink-soft); }
+}
+
 .project__summary {
   margin: 0;
   font-size: 1.02em;

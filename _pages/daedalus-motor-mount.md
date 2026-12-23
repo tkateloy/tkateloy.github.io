@@ -12,7 +12,7 @@ share: false
 comments: false
 ---
 
-I redesigned the motor mount and fin can into a **stronger part that should print more reliably**, for almost no added weight. It's a single PETG print that holds the 29 mm motor in the 38 mm body tube, with the three fins built in.
+I'm the **original designer** of Team Centauri's motor mount and fin can. After the first version, I redesigned it into a **stronger part that should print more reliably**, for almost no added weight. It's a single PETG print that holds the 29 mm motor in the 38 mm body tube, with the three fins built in.
 
 <img src="/images/fin-can-before.jpg" alt="Before: fin can with a slatted motor mount" width="32%"> <img src="/images/fin-can-v3.jpg" alt="After: motor mount made of a thin ribbed tube" width="32%"> <img src="/images/fin-can-v3-cutaway.jpg" alt="Cutaway of the redesigned motor mount" width="32%">
 

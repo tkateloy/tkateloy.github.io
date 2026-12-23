@@ -7,7 +7,7 @@ share: false
 comments: false
 ---
 
-At UC San Diego's Rocket Propulsion Laboratory (RPL), I'm on **Project Daedalus** with **Team Centauri**, a 4–6 person team designing and building a G-class model rocket, flying an **AeroTech G80T-7** motor, for a **Spring 2027 launch**. My main focus is avionics, and I'm also part of the structures group. After Daedalus, I plan to move on to **Project Phoenix**.
+At UC San Diego's Rocket Propulsion Laboratory (RPL), I'm on **Project Daedalus** with **Team Centauri**, a 4–6 person team designing and building a G-class model rocket, flying an **AeroTech G80T-7** motor, for a **Spring 2027 launch**. My main responsibility is avionics, but I play a key role in the structures portion. After Daedalus, I plan to move on to **Project Phoenix**.
 
 Avionics
 ======
@@ -17,7 +17,7 @@ I also plan to use the same sensor data to **log kinematic data** during the fli
 
 Structures
 ======
-I designed the motor mount, fin can and nose cone:
+I'm the original designer of the motor mount and fin can, and I also designed the nose cone:
 
 {% assign subpages = site.pages | where: "parent_url", page.url | sort: "order" %}
 <ul class="project-list" style="margin-bottom:2em">

@@ -17,7 +17,7 @@ I also plan to use the same sensor data to **log kinematic data** during the fli
 
 Structures
 ======
-I designed the motor mount, fin can and nose cone. Each has its own page:
+I designed the motor mount, fin can and nose cone:
 
 {% assign subpages = site.pages | where: "parent_url", page.url | sort: "order" %}
 <ul class="project-list" style="margin-bottom:2em">
